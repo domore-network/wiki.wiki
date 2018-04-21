@@ -6,5 +6,5 @@
 
 ### Open questions
 
-* Staking logic
+* [Staking R&D](https://github.com/domore-network/wiki/wiki/Staking-R&D)
 * Token distribution equation
