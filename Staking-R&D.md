@@ -5,21 +5,53 @@
 1. Protect against bad actors draining account by paying talent more than alternatives they bring to network 
 2. Need to be able to keep people who may not be directly profitable but valuable to the network. 
 3. Partners need to be incentivise to build and manage teams for max performance 
-4. Talent needs to be incentivised to push for performance 
+4. Talent needs to be incentivised to push for performance
+5. Optimising payout from distribution account.
+
+|                          | Opening   | Month     | Closing   |
+|--------------------------|-----------|-----------|-----------|
+| Monthly cost             |           | £5,416    |           |
+| Monthly billables 	   |           | £10,000   |           |
+| Profit                   |           | £4,584    |           |
+| Period of stake (mths)   |           | 3         |           |
+| Required Stake value     |           | £16,248   |           |
+| Staking share of profit  |           | 2%        |           |
+| payback period (mths)    |           | 12        |           |
+| Returns                  |           | £1,100    |           |
+| Return (%)               |           | 6.8%      |           |
+|                          |           |           |           |
+| Cashflow account         | £2m       | -£65,000  | £2m       |
+| Distribution account     | £400k     | -£65,000+££16,248 | £400k   |
+|                          |           |           |           |
+| Tokens                   | 100       | 100       | 100       |
+| Token value              | £2,500    | £2,500    | £2,500    |
+| Tokens at risk           | 6.4992    | 6.4992    | 6.4992    |
 
 ## Stake amount that is destroyed 
 
 Talent is paid by network and need some sort of review board. Fines that destroy stake to avoid bad actors. 
 
-Challenges
+Cashflow account to distribution ratio:
+
+- 6-12 month salaries for talent pool?
+- Maybe it’s quarterly with cash kept to fund next quarter salaries + expenses + X% buffer. If any profit is made then can be distributed. If nothing is made next quarter than nothing will be distributed. 
+
+**Challenges**
 
 1. If amount destroyed is same as cost to network then just sharing benefit and not risk
-2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. 
+2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. Have to either incentivise talent (and partners?) to maximise resource. 
 
 ## Stake enough to cover salaries each quarter or year
 
-Staked tokens will fund salaries. With those doing the staking being 
+Staked tokens will fund salaries.
+
+The network will have active partners who will be rewarded differently to other token holders. Those who stake their coins will be able to decide on talent and will be rewarded differently than general token holders. (They get tokens. General token holders just see appreciation through buybacks - don’t think this works)
+
+**Challenges**
+
+Isn’t there a fundamental issue that someone can be a bad partner at the detriment to rest of partners? Needs to be penalty as well as reward? And if that’s true need to be able to systematically define what bad partner looks like. 
 
 ## Teams own talent 
 
 We know that the hardest part is being connected to the demand side. This is why this will be rewarded most. Supply side will probably follow with teams investing in talent to exploit demand. 
+
