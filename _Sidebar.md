@@ -1,6 +1,6 @@
-## Basics
+### Basics
 
-* Home
+* [Home](https://github.com/domore-network/wiki/wiki)
 * domore introduction
 * domore whitepaper
 
