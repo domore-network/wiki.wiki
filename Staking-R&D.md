@@ -1,5 +1,15 @@
 # Proposals for staking on talent
 
+Currently the plan is to have network based talent to share the risk and reward. 
+
+We wanted to create a system that would incentivise long term collaboration with shared risk and reward without the need for top down management and high trust relationships for management of revenues, costs, and profit share. We wanted work to be more like open source software development where we were able to collaborate with people we respected to deliver high quality outcomes.
+
+The approach we’re taking to solving these problems is to build a high quality talent partner network that is empowered and incentivised to collaborate in pursuit of great work. 
+
+Partners work to build the capacity and capabilities in the network, which then both attracts clients and enables us to add more value to them. To achieve this at scale requires ongoing collaboration between autonomous actors who are able to begin adding value without gatekeepers and then benefit from collectively created value.
+
+We will be utilising tokens to incentivise the building and growing of network. As the value and thus profitability of the network grows, those who have earned tokens will see their value rise.
+
 ### Variables to be solved for:
 
 1. Protect against bad actors draining account by paying talent more than alternatives they bring to network 
