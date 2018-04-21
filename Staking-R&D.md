@@ -69,6 +69,6 @@ We know that the hardest part is being connected to the demand side. This is why
 # Notes
 
 1. Don't think partners will work in the way that suggests network owns talent. Don't think partners in abstract think how many engineers or designers do we need. They hire people on their teams to deliver outcomes and hire more when they have more work (demand driven) than they can handle. So people proposing talent to the network is probably a false idea. People should hire into their teams. Thus the value of the network is:
->>> 1. Greater capacity as a network makes more clients come to you with larger projects. They will still tend to come to partners who have proven their ability to co-ordinate talent in the network to produce outcomes, but network will enable clients to bring more work an larger projects to partners. 
->>> 2. Partners don't have to manage and own entire time of talent in network. Talent can work collaboratively. Joint selling makes this easy.
->>> 3. 
+> 1. Greater capacity as a network makes more clients come to you with larger projects. They will still tend to come to partners who have proven their ability to co-ordinate talent in the network to produce outcomes, but network will enable clients to bring more work an larger projects to partners. 
+> 2. Partners don't have to manage and own entire time of talent in network. Talent can work collaboratively. Joint selling makes this easy.
+> 3. 
