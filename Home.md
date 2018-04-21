@@ -1,4 +1,4 @@
-# Welcome to the domore Wiki
+# Welcome to the domore wiki
 
 This is the community maintained wiki covering all sorts of information on the collaborative talent platform built by the domore foundation.
 
