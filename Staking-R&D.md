@@ -1,14 +1,10 @@
 # Proposals for staking on talent
 
-Currently the plan is to have network based talent to share the risk and reward. 
+I have been trying to figure out what is the best approach for building and managing the supply side of our talent network. We need talent to: 
 
-We wanted to create a system that would incentivise long term collaboration with shared risk and reward without the need for top down management and high trust relationships for management of revenues, costs, and profit share. We wanted work to be more like open source software development where we were able to collaborate with people we respected to deliver high quality outcomes.
-
-The approach we’re taking to solving these problems is to build a high quality talent partner network that is empowered and incentivised to collaborate in pursuit of great work. 
-
-Partners work to build the capacity and capabilities in the network, which then both attracts clients and enables us to add more value to them. To achieve this at scale requires ongoing collaboration between autonomous actors who are able to begin adding value without gatekeepers and then benefit from collectively created value.
-
-We will be utilising tokens to incentivise the building and growing of network. As the value and thus profitability of the network grows, those who have earned tokens will see their value rise.
+1. work together on an on-going basis 
+2. Need a mix of skills and experience levels
+3. for there to be a healthy ratio between those who sell and those who produce great work - not that these characteristics are mutually exclusive. 
 
 ### Variables to be solved for:
 
@@ -17,6 +13,15 @@ We will be utilising tokens to incentivise the building and growing of network. 
 3. Partners need to be incentivise to build and manage teams for max performance 
 4. Talent needs to be incentivised to push for performance
 5. Optimising payout from distribution account.
+
+## Stake amount that is destroyed 
+
+Currently the plan is to have network based talent to share the risk and reward. Talent is paid by network and need some sort of review board. Fines that destroy stake to avoid bad actors. 
+
+Cashflow account to distribution ratio:
+
+- 6-12 month salaries for talent pool?
+- Maybe it’s quarterly with cash kept to fund next quarter salaries + expenses + X% buffer. If any profit is made then can be distributed. If nothing is made next quarter than nothing will be distributed. 
 
 |                          | Opening   | Month     | Closing   |
 |--------------------------|-----------|-----------|-----------|
@@ -36,15 +41,6 @@ We will be utilising tokens to incentivise the building and growing of network. 
 | Tokens                   | 100       | 100       | 100       |
 | Token value              | £2,500    | £2,500    | £2,500    |
 | Tokens at risk           | 6.4992    | 6.4992    | 6.4992    |
-
-## Stake amount that is destroyed 
-
-Talent is paid by network and need some sort of review board. Fines that destroy stake to avoid bad actors. 
-
-Cashflow account to distribution ratio:
-
-- 6-12 month salaries for talent pool?
-- Maybe it’s quarterly with cash kept to fund next quarter salaries + expenses + X% buffer. If any profit is made then can be distributed. If nothing is made next quarter than nothing will be distributed. 
 
 **Challenges**
 
