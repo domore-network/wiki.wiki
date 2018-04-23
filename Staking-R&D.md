@@ -36,9 +36,7 @@ The network will have active partners who will be rewarded differently to other 
 
 **Advantages**
 
-[*] testing
-[] how
-[] now
+
 
 **Challenges**
 
