@@ -1,10 +1,6 @@
 # Proposals for staking on talent
 
-I have been trying to figure out what is the best approach for building and managing the supply side of our talent network. We need talent to: 
-
-1. work together on an on-going basis 
-2. Need a mix of skills and experience levels
-3. for there to be a healthy ratio between those who sell and those who produce great work - not that these characteristics are mutually exclusive. 
+I have been trying to figure out what is the best approach for building and managing the supply side of our talent network.
 
 ### Variables to be solved for:
 
@@ -13,6 +9,9 @@ I have been trying to figure out what is the best approach for building and mana
 3. Partners need to be incentivise to build and manage teams for max performance 
 4. Talent needs to be incentivised to push for performance
 5. Optimising payout from distribution account.
+6. Need talent to work together on an on-going basis
+7. Need a mix of skills and experience levels
+8. For there to be a healthy ratio between those who sell and those who produce great work - not that these characteristics are mutually exclusive.
 
 ## Stake amount that is destroyed 
 
