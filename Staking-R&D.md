@@ -4,9 +4,9 @@ I have been trying to figure out what is the best approach for building and mana
 
 ### Variables to be solved for:
 
-1. Protect against bad actors draining account by paying talent more than alternatives they bring to network 
-2. Need to be able to keep people who may not be directly profitable but valuable to the network. 
-3. Partners need to be incentivise to build and manage teams for max performance 
+1. Protect against bad actors draining account by paying talent more than alternatives they bring to network
+2. Need to be able to keep people who may not be directly profitable but valuable to the network.
+3. Partners need to be incentivise to build and manage teams for max performance
 4. Talent needs to be incentivised to push for performance
 5. Optimising payout from distribution account.
 6. Need talent to work together on an on-going basis
@@ -15,19 +15,20 @@ I have been trying to figure out what is the best approach for building and mana
 
 ### Key solution concepts
 
-1. Staking on talent
-2. Team owned talent
+1. Staking on talent investment
+2. Staking on talent as vetting
+3. Team owned talent
 
-## Stake amount that is destroyed 
+## Stake amount that is destroyed
 
 **Overview**
 
-Currently the plan is to have network based talent to share the risk and reward. Talent is paid by network and need some sort of review board. Fines that destroy stake to avoid bad actors. 
+Currently the plan is to have network based talent to share the risk and reward. Talent is paid by network and need some sort of review board. Fines that destroy stake to avoid bad actors.
 
 Cashflow account to distribution ratio:
 
 - 6-12 month salaries for talent pool?
-- Maybe it’s quarterly with cash kept to fund next quarter salaries + expenses + X% buffer. If any profit is made then can be distributed. If nothing is made next quarter than nothing will be distributed. 
+- Maybe it’s quarterly with cash kept to fund next quarter salaries + expenses + X% buffer. If any profit is made then can be distributed. If nothing is made next quarter than nothing will be distributed.
 
 Staked tokens will fund salaries.
 
@@ -36,33 +37,60 @@ The network will have active partners who will be rewarded differently to other 
 
 **Advantages**
 
-
+1. Higher margin and thus profit for network
+2. Easier to onboard mix of talent when just paying them a reliable rate as then becomes viable alternative to salaried position.
 
 **Challenges**
 
 1. If amount destroyed is same as cost to network then just sharing benefit and not risk
-2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. Have to either incentivise talent (and partners?) to maximise resource. 
+2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. Have to either incentivise talent (and partners?) to maximise resource.
+3. Isn’t there a fundamental issue that someone can be a bad partner at the detriment to rest of partners? Needs to be penalty as well as reward? And if that’s true need to be able to systematically define what bad partner looks like.
+4. Don't think partners will work in the way that suggests network owns talent. Don't think partners in abstract think how many engineers or designers do we need. They hire people on their teams to deliver outcomes and hire more when they have more work (demand driven) than they can handle. So people proposing talent to the network is probably a false idea.
 
-Isn’t there a fundamental issue that someone can be a bad partner at the detriment to rest of partners? Needs to be penalty as well as reward? And if that’s true need to be able to systematically define what bad partner looks like. 
-
-## Teams own talent 
+## Teams own talent
 
 **Overview**
 
-We know that the hardest part is being connected to the demand side. This is why this will be rewarded most. Supply side will probably follow with teams investing in talent to exploit demand. 
+This makes sense because of how teams actually work. They find clients and then use a verity of relationship structures to add more value:
 
-Don't think partners will work in the way that suggests network owns talent. Don't think partners in abstract think how many engineers or designers do we need. They hire people on their teams to deliver outcomes and hire more when they have more work (demand driven) than they can handle. So people proposing talent to the network is probably a false idea. People should hire into their teams. Thus the value of the network is:
+1. Partner with other senior talent
+2. Hire contractors on day rate
+3. Hire full time team members
 
-    a. Greater capacity as a network makes more clients come to you with larger projects. They will still tend to come to partners who have proven their ability to co-ordinate talent in the network to produce outcomes, but network will enable clients to bring more work an larger projects to partners. 
-    b. Partners don't have to manage and own entire time of talent in network. Talent can work collaboratively. Joint selling makes this easy.
-    c. 
+Partners work to build the capacity and capabilities in the network, which then both attracts clients and enables us to add more value to them. So how does network add value?
+
+1. Selling in network to exploit opportunities from demand side
+2. Increasing capabilities and capacity
+3. Building reputation and skills together.
+
+This means the network's incentive system will work to encourage:
+
+1. Users to bring all project opportunities to the network
+2. The network to bring talent into network
+3. Teams to deliver high value outcomes over just sell time
 
 **Advantages**
 
+1. They will still tend to come to partners who have proven their ability to co-ordinate talent in the network to produce outcomes, but network will enable clients to bring more work an larger projects to partners.
 
 **Challenges**
 
+1. Network will make less as it won’t be able to make large margin on talent pool time.
 
+---
+
+# Open Questions
+
+Q: If there was the demand there would supply follow?
+A: I don't think so because talent is as scarce if not more scarce than demand.
+Q: Do I believe that experts can sell more talent into clients?
+A: YES
+Q: What is ideal arrangement of talent?
+A: Senior talent who you trust to be able to deliver high quality outcomes.
+Q: How do you make money on this?
+A: Partners sell client outcomes then leverage talent that is vetted to deliver - earn a margin on the talent time.
+Q:
+A:
 
 ---
 
@@ -81,7 +109,7 @@ Don't think partners will work in the way that suggests network owns talent. Don
 | Return (%)               |           | 6.8%      |           |
 |                          |           |           |           |
 | Cashflow account         | £2m       | -£65,000  | £2m       |
-| Distribution account     | £400k     | -£65,000+££16,248 | £400k   |
+| Distribution account     | £400k     | -£65,000 +£16,248 | £400k   |
 |                          |           |           |           |
 | Tokens                   | 100       | 100       | 100       |
 | Token value              | £2,500    | £2,500    | £2,500    |
