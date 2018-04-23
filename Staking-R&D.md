@@ -15,6 +15,8 @@ I have been trying to figure out what is the best approach for building and mana
 
 ## Stake amount that is destroyed 
 
+**Overview**
+
 Currently the plan is to have network based talent to share the risk and reward. Talent is paid by network and need some sort of review board. Fines that destroy stake to avoid bad actors. 
 
 Cashflow account to distribution ratio:
@@ -41,6 +43,8 @@ Cashflow account to distribution ratio:
 | Token value              | £2,500    | £2,500    | £2,500    |
 | Tokens at risk           | 6.4992    | 6.4992    | 6.4992    |
 
+**Advantages**
+
 **Challenges**
 
 1. If amount destroyed is same as cost to network then just sharing benefit and not risk
@@ -48,9 +52,15 @@ Cashflow account to distribution ratio:
 
 ## Stake enough to cover salaries each quarter or year
 
+**Overview**
+
 Staked tokens will fund salaries.
 
 The network will have active partners who will be rewarded differently to other token holders. Those who stake their coins will be able to decide on talent and will be rewarded differently than general token holders. (They get tokens. General token holders just see appreciation through buybacks - don’t think this works)
+
+**Advantages**
+
+
 
 **Challenges**
 
@@ -58,8 +68,19 @@ Isn’t there a fundamental issue that someone can be a bad partner at the detri
 
 ## Teams own talent 
 
+**Overview**
+
 We know that the hardest part is being connected to the demand side. This is why this will be rewarded most. Supply side will probably follow with teams investing in talent to exploit demand. 
 
+
+**Advantages**
+
+
+**Challenges**
+
+
+
+---
 
 # Notes
 
