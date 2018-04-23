@@ -81,16 +81,16 @@ This means the network's incentive system will work to encourage:
 
 # Open Questions
 
-Q: If there was the demand there would supply follow?
-A: I don't think so because talent is as scarce if not more scarce than demand.
-Q: Do I believe that experts can sell more talent into clients?
-A: YES
-Q: What is ideal arrangement of talent?
-A: Senior talent who you trust to be able to deliver high quality outcomes.
-Q: How do you make money on this?
-A: Partners sell client outcomes then leverage talent that is vetted to deliver - earn a margin on the talent time.
-Q:
-A:
+- Q: If there was the demand there would supply follow?
+- A: I don't think so because talent is as scarce if not more scarce than demand.
+- Q: Do I believe that experts can sell more talent into clients?
+- A: YES
+- Q: What is ideal arrangement of talent?
+- A: Senior talent who you trust to be able to deliver high quality outcomes.
+- Q: How do you make money on this?
+- A: Partners sell client outcomes then leverage talent that is vetted to deliver - earn a margin on the talent time.
+- Q:
+- A:
 
 ---
 
