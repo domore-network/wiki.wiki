@@ -13,7 +13,7 @@ I have been trying to figure out what is the best approach for building and mana
 7. Need a mix of skills and experience levels
 8. For there to be a healthy ratio between those who sell and those who produce great work - not that these characteristics are mutually exclusive.
 
-### Key solution concept
+### Key solution concepts
 
 1. Staking on talent
 2. Team owned talent
