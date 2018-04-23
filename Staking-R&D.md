@@ -13,6 +13,11 @@ I have been trying to figure out what is the best approach for building and mana
 7. Need a mix of skills and experience levels
 8. For there to be a healthy ratio between those who sell and those who produce great work - not that these characteristics are mutually exclusive.
 
+### Key solution concept
+
+1. Staking on talent
+2. Team owned talent
+
 ## Stake amount that is destroyed 
 
 **Overview**
@@ -23,6 +28,45 @@ Cashflow account to distribution ratio:
 
 - 6-12 month salaries for talent pool?
 - Maybe it’s quarterly with cash kept to fund next quarter salaries + expenses + X% buffer. If any profit is made then can be distributed. If nothing is made next quarter than nothing will be distributed. 
+
+Staked tokens will fund salaries.
+
+The network will have active partners who will be rewarded differently to other token holders. Those who stake their coins will be able to decide on talent and will be rewarded differently than general token holders. (They get tokens. General token holders just see appreciation through buybacks - don’t think this works)
+
+
+**Advantages**
+
+
+
+**Challenges**
+
+1. If amount destroyed is same as cost to network then just sharing benefit and not risk
+2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. Have to either incentivise talent (and partners?) to maximise resource. 
+
+Isn’t there a fundamental issue that someone can be a bad partner at the detriment to rest of partners? Needs to be penalty as well as reward? And if that’s true need to be able to systematically define what bad partner looks like. 
+
+## Teams own talent 
+
+**Overview**
+
+We know that the hardest part is being connected to the demand side. This is why this will be rewarded most. Supply side will probably follow with teams investing in talent to exploit demand. 
+
+Don't think partners will work in the way that suggests network owns talent. Don't think partners in abstract think how many engineers or designers do we need. They hire people on their teams to deliver outcomes and hire more when they have more work (demand driven) than they can handle. So people proposing talent to the network is probably a false idea. People should hire into their teams. Thus the value of the network is:
+
+    a. Greater capacity as a network makes more clients come to you with larger projects. They will still tend to come to partners who have proven their ability to co-ordinate talent in the network to produce outcomes, but network will enable clients to bring more work an larger projects to partners. 
+    b. Partners don't have to manage and own entire time of talent in network. Talent can work collaboratively. Joint selling makes this easy.
+    c. 
+
+**Advantages**
+
+
+**Challenges**
+
+
+
+---
+
+# Notes
 
 |                          | Opening   | Month     | Closing   |
 |--------------------------|-----------|-----------|-----------|
@@ -42,51 +86,3 @@ Cashflow account to distribution ratio:
 | Tokens                   | 100       | 100       | 100       |
 | Token value              | £2,500    | £2,500    | £2,500    |
 | Tokens at risk           | 6.4992    | 6.4992    | 6.4992    |
-
-**Advantages**
-
-**Challenges**
-
-1. If amount destroyed is same as cost to network then just sharing benefit and not risk
-2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. Have to either incentivise talent (and partners?) to maximise resource. 
-
-## Stake enough to cover salaries each quarter or year
-
-**Overview**
-
-Staked tokens will fund salaries.
-
-The network will have active partners who will be rewarded differently to other token holders. Those who stake their coins will be able to decide on talent and will be rewarded differently than general token holders. (They get tokens. General token holders just see appreciation through buybacks - don’t think this works)
-
-**Advantages**
-
-
-
-**Challenges**
-
-Isn’t there a fundamental issue that someone can be a bad partner at the detriment to rest of partners? Needs to be penalty as well as reward? And if that’s true need to be able to systematically define what bad partner looks like. 
-
-## Teams own talent 
-
-**Overview**
-
-We know that the hardest part is being connected to the demand side. This is why this will be rewarded most. Supply side will probably follow with teams investing in talent to exploit demand. 
-
-
-**Advantages**
-
-
-**Challenges**
-
-
-
----
-
-# Notes
-
-1. Don't think partners will work in the way that suggests network owns talent. Don't think partners in abstract think how many engineers or designers do we need. They hire people on their teams to deliver outcomes and hire more when they have more work (demand driven) than they can handle. So people proposing talent to the network is probably a false idea. People should hire into their teams. Thus the value of the network is:
-> a. Greater capacity as a network makes more clients come to you with larger projects. They will still tend to come to partners who have proven their ability to co-ordinate talent in the network to produce outcomes, but network will enable clients to bring more work an larger projects to partners. 
-
-> b. Partners don't have to manage and own entire time of talent in network. Talent can work collaboratively. Joint selling makes this easy.
-
-> c. 
