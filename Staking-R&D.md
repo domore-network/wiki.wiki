@@ -19,6 +19,8 @@ I have been trying to figure out what is the best approach for building and mana
 2. Team owned talent
 3. Staking on talent as vetting
 
+---
+
 ## Stake amount that is destroyed
 
 **Overview**
@@ -43,6 +45,8 @@ The network will have active partners who will be rewarded differently to other 
 2. This protects against minimum utilisation, but may not be great at pushing for max performance from talent. Have to incentivise talent (and partners?) to maximise resource.
 3. Is there a fundamental issue that someone can be a bad partner at the detriment to rest of partners? Needs to be penalty as well as reward? And if that’s true need to be able to systematically define what bad partner looks like.
 4. Don't think partners will work in the way that suggests network owns talent. Don't think partners in abstract think how many engineers or designers do we need. They hire people on their teams to deliver outcomes and hire more when they have more work (demand driven) than they can handle. So people proposing talent to the network is probably a false idea.
+
+---
 
 ## Teams own talent
 
@@ -71,6 +75,22 @@ Partners work to build the capacity and capabilities in the network, which then 
 
 ---
 
+## Stake amount that is destroyed
+
+**Overview**
+
+Instead of staking on talent that gets monthly rate or simply letting teams independently build capabilities - we allow partners to stake on talent they believe are high quality to help bring them into network.
+
+**Advantages**
+
+1.
+
+**Challenges**
+
+1. 
+
+---
+
 # Open Questions
 
 - Q: If there was the demand there would supply follow?
@@ -82,7 +102,7 @@ Partners work to build the capacity and capabilities in the network, which then 
 - Q: How do you make money on this?
 - A: Partners sell client outcomes then leverage talent that is vetted to deliver - earn a margin on the talent time.
 - Q: What drives what in this industry? Demand will pull supply to collaborate without any financial support?
-- A: Maybe... 
+- A: Maybe...
 
 ---
 
