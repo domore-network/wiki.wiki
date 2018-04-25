@@ -6,5 +6,4 @@
 
 ### Open questions
 
-* [Staking R&D](https://github.com/domore-network/wiki/wiki/Staking-R&D)
 * [Token distribution R&D](https://github.com/domore-network/wiki/wiki/Token-distribution-R&D)
