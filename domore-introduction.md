@@ -4,7 +4,6 @@
    * [About domore](#about-domore)
       * [History](#history)
    * [Key user types](#key-user-types)
-      * [Partners](#partners)
       * [Talent](#talent)
       * [Clients](#clients)
    * [Open questions](#open-questions)
