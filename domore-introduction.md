@@ -8,7 +8,6 @@
       * [Talent](#talent)
       * [Clients](#clients)
    * [Open questions](#open-questions)
-      * [Staking](#staking)
       * [Token distribution](#token-distribution)
    * [How do you buy and sell do-coins, the currency of domore?](#how-do-you-buy-and-sell-does-the-currency-of-domore)
    * [Concluding remarks](#concluding-remarks)
