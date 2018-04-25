@@ -23,13 +23,22 @@
 
 # User types
 
-* Partners
-* Talent
-* Clients
+### Talent
+
+1. Greater access to high quality vetted talent when needed on projects
+2. Opportunities to be pulled into more work 
+3. Cross-selling agreements and invoicing made simpler
+4. Focus on great work by working directly with clients
+5. Ability to pitch for larger projects with bigger clients like big agency. 
+6. Share of profits from network they help build. 
+
+### Clients 
+
+1. Greater access to expertise when needed
+2. Work directly with top talent on ongoing basis over managed services 
+3. Single invoices
+4. Managed services over unreliable freelancers
 
 # Open questions
 
-* [Staking](https://github.com/domore-network/wiki/wiki/Staking-R&D) - This is currently the largest open questions as we need to decide on how to best incentivise the development of a high quality network of talent. There are two top level strategies:
-    * The first is to use network funds (from generated profits) to pay a fixed rate to more junior talent and thus ask partners to stake tokens on them.
-    * The second is to pay teams their fair share of profit generated with talent being on-boarded and owned by teams.
 * [Token Distribution](https://github.com/domore-network/wiki/wiki/Token-distribution-R&D)
