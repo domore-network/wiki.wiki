@@ -14,6 +14,6 @@ Please permit your contributions to be under the CC0 license,  which makes your 
 
 ## Getting started
 
-To get the basic concepts of Ethereum visit [http://domore.network](http://domore.network/). For another introduction targeted for end users but also for developers and others, see [here](https://github.com/domore-network/wiki/wiki/domore-introduction). If you want to get a deeper understanding, start by reading the [whitepaper](https://github.com/domore-network/wiki/wiki/White-Paper). 
+To get the basic concepts of domore visit [http://domore.network](http://domore.network/). For another introduction targeted for end users but also for developers and others, see [here](https://github.com/domore-network/wiki/wiki/domore-introduction). If you want to get a deeper understanding, start by reading the [whitepaper](https://github.com/domore-network/wiki/wiki/White-Paper). 
 
 If you are interested in being a core developer, find a project that interests you, and start contributing to that (maybe pro-bono initially, until maintainers like you and decide to hire you). 
